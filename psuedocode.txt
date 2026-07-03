@@ -1,0 +1,34 @@
+Log Archive Tool Psuedocode
+
+
+## Script ##
+* command = log-archive --path--
+* path = --path--
+* compress/archive path
+* rename compressed/archived as "logs_archive_YYYYMMDD_TIME.tar.gz"
+* if directory exists :
+	move file
+  else:
+  	create directory
+  	move file
+
+* if archive.log exists:
+	append archive_title
+  else:
+  	create archive.log
+  	append archive title
+  	
+
+## Inside archive.log ##
+<sorted from newest -> oldest>
+
+--archive filename--
+Date: MMDDYYYY
+TIME: 00:00:00
+
+--archive filename--
+Date: MMDDYYYY
+TIME: 00:00:00
+
+and so on....
+
