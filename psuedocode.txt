@@ -3,7 +3,7 @@ Log Archive Tool Psuedocode
 
 ## Script ##
 * command = log-archive --path--
-* path = --path--
+* path = /var/log
 * compress/archive path
 * rename compressed/archived as "logs_archive_YYYYMMDD_TIME.tar.gz"
 * if directory exists :
